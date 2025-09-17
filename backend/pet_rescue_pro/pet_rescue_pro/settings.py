@@ -88,7 +88,7 @@ DATABASES = {
         "ENGINE": "django.db.backends.postgresql",
         "NAME": "pet_rescue",      # the DB you created in pgAdmin
         "USER": "postgres",
-        "PASSWORD": "gopi0727",   # use your real password
+        "PASSWORD": "harika@25",   # use your real password
         "HOST": "localhost",
         "PORT": "5432",
     }
@@ -156,7 +156,7 @@ SIMPLE_JWT = {
 }
 
 
-ADMINS = [('Admin', 'gopim2565@gmail.com')]
+ADMINS = [('Admin')]
 
 AUTH_USER_MODEL = 'pet_rescue_app.Profile'
 
